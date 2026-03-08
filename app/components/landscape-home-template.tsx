@@ -139,6 +139,9 @@ export function LandscapeHomeTemplate({
   keywordLocation,
   marketLocation,
 }: LandscapeHomeTemplateProps) {
+  const heroHeadline = `${marketLocation} Landscape Designers \u2013 Call for a Free Consultation`;
+  const heroSubheadline = `Custom landscape design and outdoor living spaces across ${marketLocation}.`;
+
   const highlights = [
     { value: "150+", label: `${marketLocation} landscapes completed` },
     { value: "18", label: "Years of design + build experience" },
@@ -175,12 +178,10 @@ export function LandscapeHomeTemplate({
             ))}
           </div>
           <a
-            href={BOOKING_LINK}
-            target="_blank"
-            rel="noopener noreferrer"
+            href={PHONE_HREF}
             className="rounded-full bg-white px-4 py-2 text-xs font-semibold text-[var(--accent-strong)] transition hover:bg-[var(--surface-alt)]"
           >
-            Free Consultation
+            Call Now
           </a>
         </nav>
 
@@ -189,27 +190,34 @@ export function LandscapeHomeTemplate({
             Landscape Designers in {keywordLocation}
           </p>
           <h1 className="fade-up stagger-1 mt-6 max-w-3xl font-display text-4xl leading-tight md:text-6xl md:leading-[1.05]">
-            Outdoor spaces designed for California light and daily life in {marketLocation}.
+            {heroHeadline}
           </h1>
           <p className="fade-up stagger-2 mt-6 max-w-2xl text-base leading-relaxed text-white/90 md:text-lg">
-            We design and build tailored gardens, patios, and outdoor rooms for
-            homeowners in {marketLocation} that look refined, conserve water, and
-            feel effortless to live in.
+            {heroSubheadline}
           </p>
           <div className="fade-up stagger-3 mt-8 flex flex-wrap gap-4">
             <a
-              href="#projects"
+              href={PHONE_HREF}
+              aria-label={`Call ${PHONE_LABEL}`}
               className="rounded-full bg-[var(--accent)] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[var(--accent-strong)]"
             >
-              View Recent Projects
+              Call Now
             </a>
             <a
-              href="#services"
+              href={BOOKING_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
               className="rounded-full border border-white/40 bg-white/10 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/20"
             >
-              Explore Services
+              Book Consultation
             </a>
           </div>
+          <p className="mt-3 text-sm text-white/90">
+            Prefer to talk first?{" "}
+            <a href={PHONE_HREF} className="font-semibold text-white underline underline-offset-4">
+              {PHONE_LABEL}
+            </a>
+          </p>
 
           <div className="mt-12 grid gap-4 sm:grid-cols-3">
             {highlights.map((item) => (
@@ -234,9 +242,19 @@ export function LandscapeHomeTemplate({
             </h2>
           </div>
           <p className="text-sm leading-relaxed text-[var(--muted)] md:text-base">
-            From compact city courtyards to expansive hillside properties in and
-            around {marketLocation}, every project is tailored to architecture,
-            climate, and the way you host, unwind, and live outdoors.
+            We design landscapes across Los Angeles and nearby communities,
+            including Santa Monica, Beverly Hills, Pasadena, Culver City,
+            Glendale, Burbank, Malibu, Torrance, Manhattan Beach, Redondo Beach,
+            and West Hollywood. Explore our{" "}
+            <a
+              href="https://landscapedesignersinlosangeles.com/areas-served"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-[var(--accent-strong)]"
+            >
+              Areas We Serve
+            </a>{" "}
+            page to find local coverage and request service near you.
           </p>
         </div>
 
@@ -365,6 +383,121 @@ export function LandscapeHomeTemplate({
             ))}
           </div>
         </div>
+      </section>
+
+      <section className="mx-auto max-w-6xl px-5 pb-20 md:px-10 lg:px-16">
+        <article className="rounded-[1.7rem] border border-[var(--line)] bg-[var(--surface)] p-6 md:p-10">
+          <p className="text-xs uppercase tracking-[0.2em] text-[var(--muted)]">
+            Local Expertise
+          </p>
+          <h2 className="mt-3 font-display text-3xl leading-tight md:text-5xl">
+            Landscaping in Los Angeles: What Homeowners Should Know Before They Build
+          </h2>
+          <div className="mt-6 space-y-5 text-sm leading-relaxed text-[var(--muted)] md:text-base">
+            <p>
+              Landscaping in Los Angeles is about more than curb appeal. Homes
+              across the city face long dry seasons, intense summer sun,
+              changing soils, and neighborhood microclimates that shift quickly
+              between the coast, foothills, and inland streets. A planting plan
+              that thrives in Malibu can struggle in Pasadena, and drainage
+              solutions in Glendale often differ from those in Culver City. That
+              is why every project should begin with site-specific strategy
+              instead of one-size-fits-all templates. If you are planning an
+              upgrade, <a href={PHONE_HREF} className="font-semibold text-[var(--accent-strong)]">Call today for a consultation</a> and get a
+              professional assessment before you invest.
+            </p>
+            <p>
+              One of the first priorities in Southern California is drought
+              tolerant landscaping. Smart design reduces water demand without
+              sacrificing beauty by combining climate-appropriate plant groups,
+              soil preparation, mulching, and hydrozoning. Instead of applying
+              the same irrigation schedule to every section of the yard, water
+              use is tailored by sun exposure, slope, and root depth. This
+              approach creates healthier plants and lowers monthly utility costs.
+              Drought-tolerant projects can still look lush when structure,
+              texture, and seasonal color are planned with intention from the
+              beginning.
+            </p>
+            <p>
+              California native plants are another major advantage for Los
+              Angeles properties. Native species often require less supplemental
+              water once established, support pollinators, and stay more stable
+              through heat fluctuations. They also pair well with Mediterranean
+              varieties for a balanced look that feels both natural and refined.
+              A strong planting palette blends evergreen anchors, flowering
+              accents, and layered groundcovers so your garden has depth in
+              every season. Proper spacing and mature-size planning are key, so
+              beds fill in gracefully instead of becoming overgrown and costly to
+              correct.
+            </p>
+            <p>
+              Irrigation efficiency is where many landscapes either succeed for
+              years or become expensive to maintain. High-performance systems use
+              pressure regulation, matched precipitation rates, smart
+              controllers, and weather-based scheduling to prevent runoff and
+              overspray. Drip lines in planting zones and focused nozzles in turf
+              alternatives help every gallon go where it is needed. Ongoing
+              checks for leaks, clogged emitters, and controller updates protect
+              both your landscape and your water budget. If your system is
+              outdated, <a href={PHONE_HREF} className="font-semibold text-[var(--accent-strong)]">Speak with a Los Angeles landscape designer</a> to
+              map practical upgrades.
+            </p>
+            <p>
+              Hillside landscaping requires specialized planning that blends
+              engineering awareness with visual cohesion. Sloped properties in
+              Los Angeles can face erosion, uneven drainage, and access
+              limitations that flat lots do not. Effective hillside design may
+              include retaining walls, terracing, deep-rooted plantings, and
+              carefully directed runoff paths that protect both the home and the
+              yard below. Material selections matter as much as layout, because
+              weight, permeability, and maintenance needs all impact long-term
+              stability. A well-executed hillside plan turns difficult terrain
+              into usable outdoor zones.
+            </p>
+            <p>
+              Patio and hardscape design should always support daily living, not
+              just appearance. In Los Angeles, the best hardscapes balance heat
+              performance, drainage, slip resistance, and architectural style.
+              Permeable pavers, natural stone, concrete finishes, and integrated
+              edging each have a role depending on the property and intended use.
+              Thoughtful circulation paths connect entries, seating, and garden
+              zones so movement feels intuitive. When patio dimensions are
+              planned around real furniture and hosting patterns, the result is a
+              space that feels comfortable and intentional from the first day.
+            </p>
+            <p>
+              Outdoor living spaces continue to drive the highest homeowner value
+              because they extend how people use their homes year-round. Covered
+              dining areas, shade structures, low-voltage lighting, fire
+              features, and integrated planting can transform underused yards
+              into everyday gathering places. The strongest designs combine
+              comfort and resilience, so materials hold up while the space still
+              feels warm and inviting. Whether your priority is quiet family
+              evenings or larger weekend entertaining, planning around your
+              lifestyle is what makes the investment pay off. For expert guidance
+              tailored to your property goals, call now or book a consultation.
+            </p>
+            <p>
+              Local knowledge also matters when scheduling and sequencing a
+              project. Permit needs, HOA standards, slope reviews, and utility
+              constraints can affect scope and timeline, especially when multiple
+              trades are involved. Working with a team that understands the local
+              process helps avoid delays and keeps budgets realistic.
+              If you want to confirm whether we service your neighborhood, visit
+              our <Link href="/areas-served" className="font-semibold text-[var(--accent-strong)]">Areas Served</Link> page for the full directory of
+              nearby communities and location-specific pages.
+            </p>
+            <p>
+              The right landscape plan creates beauty now and better performance
+              over time. When design, plant selection, irrigation strategy, and
+              build quality align, homeowners get a yard that is easier to
+              maintain and more enjoyable every week of the year. If you are
+              ready to begin, <a href={PHONE_HREF} className="font-semibold text-[var(--accent-strong)]">Speak with a Los Angeles landscape designer</a>,
+              then <a href={BOOKING_LINK} target="_blank" rel="noopener noreferrer" className="font-semibold text-[var(--accent-strong)]">Schedule your landscape design consultation</a>
+              to start your project with a clear, professional plan.
+            </p>
+          </div>
+        </article>
       </section>
 
       <section id="contact" className="px-5 pb-24 md:px-10 lg:px-16">

@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { LandscapeHomeTemplate } from "./components/landscape-home-template";
 
 export const metadata: Metadata = {
-  title: "Landscape Designers in Los Angeles | Verdant Studio LA",
+  title: "Los Angeles Landscape Designers - Call for a Free Consultation",
   description:
-    "Landscape Designers in Los Angeles delivering drought-conscious outdoor living spaces, tailored planting plans, and full design-build services.",
+    "Custom landscape design and outdoor living spaces across Los Angeles. Call now or book a consultation with a local landscape designer.",
 };
 
 export default function Home() {
